@@ -20,10 +20,6 @@ export function HeaderNavClient() {
   }, []);
 
   useEffect(() => {
-    setSubmenuOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
     const onDoc = (e: MouseEvent) => {
       if (!submenuOpen || !mobileNav) return;
       if (liRef.current && !liRef.current.contains(e.target as Node)) {
@@ -43,7 +39,7 @@ export function HeaderNavClient() {
   const menuChildActive = MENU_SUBPAGE_ITEMS.some((i) => i.href === pathname);
 
   return (
-    <ul className="ak-nav_list">
+    <ul className="ak-nav_list" key={pathname}>
       <li>
         <Link href="/" data-key="nav_home">
           Startseite

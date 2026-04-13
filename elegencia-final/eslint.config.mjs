@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendor / minified scripts (not authored TypeScript)
+    "public/assets/js/**",
   ]),
 ]);
 
