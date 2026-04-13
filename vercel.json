@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install --prefix elegencia-final",
+  "buildCommand": "npm run build --prefix elegencia-final"
+}

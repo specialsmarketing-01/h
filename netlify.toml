@@ -1,0 +1,4 @@
+# Next.js app lives in elegencia-final/ — set base so Netlify builds the correct project.
+[build]
+  base = "elegencia-final"
+  command = "npm run build"

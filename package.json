@@ -1,0 +1,10 @@
+{
+  "name": "elegencia",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix elegencia-final",
+    "build": "npm run build --prefix elegencia-final",
+    "start": "npm run start --prefix elegencia-final",
+    "lint": "npm run lint --prefix elegencia-final"
+  }
+}
